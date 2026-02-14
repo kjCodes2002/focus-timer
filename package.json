@@ -1,6 +1,7 @@
 {
-  "name": "firstApp",
+  "name": "first-app",
   "version": "0.0.1",
+  "description": "A minimal, cross-platform Focus Timer built with React Native.",
   "private": true,
   "scripts": {
     "android": "react-native run-android",

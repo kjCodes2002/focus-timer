@@ -1,14 +1,55 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Focus Timer
 
-# Getting Started
+A minimal and effective **Focus Timer** built with **React Native**. This app helps you manage your time by allowing you to set custom countdowns for your focus sessions.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Features
 
-## Step 1: Start Metro
+-   **Customizable Timer**: Set any duration in minutes.
+-   **Visual Feedback**:
+    -   **Dark Mode**: Default dark background (`#121212`) for focus.
+    -   **Completion Indicator**: Background turns light green (`#d4edda`) when the timer ends.
+-   **Simple Controls**: Easy-to-use Start and Reset buttons.
+-   **Cross-Platform**: Runs on both iOS and Android.
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## Prerequisites
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+Before starting, ensure you have the following installed:
+
+-   **Node.js**: `>= 18` is recommended.
+-   **Watchman**: `brew install watchman` (macOS).
+-   **JDK**: JDK 17 (recommended for React Native 0.73+).
+-   **Android Studio** & **Android SDK**.
+-   **Xcode** (for iOS development on macOS).
+-   **CocoaPods**: `sudo gem install cocoapods` (for iOS).
+
+For detailed setup instructions, refer to the [React Native Environment Setup](https://reactnative.dev/docs/environment-setup).
+
+## Getting Started
+
+### 1. Install Dependencies
+
+First, install the project dependencies:
+
+```sh
+# Using npm
+npm install
+
+# OR using Yarn
+yarn install
+```
+
+### 2. Install iOS Dependencies (macOS only)
+
+```sh
+cd ios
+bundle install
+bundle exec pod install
+cd ..
+```
+
+### 3. Start Metro
+
+Start the Metro bundler:
 
 ```sh
 # Using npm
@@ -18,11 +59,11 @@ npm start
 yarn start
 ```
 
-## Step 2: Build and run your app
+### 4. Run the App
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+Open a new terminal tab and run the app on a simulator or device:
 
-### Android
+#### Android
 
 ```sh
 # Using npm
@@ -32,23 +73,7 @@ npm run android
 yarn android
 ```
 
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+#### iOS
 
 ```sh
 # Using npm
@@ -58,40 +83,27 @@ npm run ios
 yarn ios
 ```
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+## Usage
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+1.  **Enter Time**: Input the desired focus duration in minutes.
+2.  **Start**: Tap the "Start" button to begin the countdown.
+3.  **Focus**: The timer will count down. The background remains dark (`#121212`) to minimize distractions.
+4.  **Complete**: When the timer hits 0:00, the background turns light green (`#d4edda`) to signal completion.
+5.  **Reset**: Tap "Reset" to stop the timer and reset it to 0.
 
-## Step 3: Modify your app
+## Troubleshooting
 
-Now that you have successfully run the app, let's make changes!
+If you encounter issues, try the following:
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+1.  **Clear Watchman watches**: `watchman watch-del-all`
+2.  **Clean Android build**: `cd android && ./gradlew clean && cd ..`
+3.  **Clean iOS build**: `cd ios && rm -rf build && cd ..`
+4.  **Reinstall node_modules**: `rm -rf node_modules && npm install`
+5.  **Reset Metro cache**: `npm start -- --reset-cache`
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+For more help, see the [React Native Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+## Learn More
 
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+- [React Native Website](https://reactnative.dev)
+- [React Native GitHub](https://github.com/facebook/react-native)
